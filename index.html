@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Temperature Converter</title>
+</head>
+<body>
+  <h2>🌡️ Celsius to Fahrenheit Converter</h2>
+
+  <!-- Input field -->
+  <input type="number" id="celsiusInput" placeholder="Enter Celsius">
+  <button onclick="convertTemp()">Convert</button>
+
+  <!-- Result will show here -->
+  <div id="result"></div>
+
+  <script>
+    function convertTemp() {
+      // 1. Get value from input
+      let celsius = document.getElementById("celsiusInput").value;
+
+      // 2. Convert to number
+      celsius = Number(celsius);
+
+      // 3. Apply formula F = (C * 9/5) + 32
+      let fahrenheit = (celsius * 9/5) + 32;
+
+      // 4. Show the result in div
+      document.getElementById("result").innerText =
+       `${celsius}°C = ${fahrenheit.toFixed(2)}°F`;
+    }
+  </script>
+</body>
+</html>
